@@ -1,0 +1,13 @@
+
+JSON zawierajacy Nazwe/id kategorii, Wartosc pytania, tresc pytania, odpowiedzic
+how to handle obrazki i audio? Czy sa w ogole?
+
+Przypisac rodzaj do odcinka w liscie odcinkow i do clue rodzaj odcinka (tournament czy normal), sprawdzic czy istnieja inne rodzaje
+Czy zapisuje niepelne kategorie? Check napisac na to
+
+Dodac date odcinka do kategorii i inne metadane
+
+
+losowanie kategorii na 2 tablice
+Osobne przesłanie odpowiedzi per kategoria, zapisane gdzieś na boku
+Interaktywne GUI, samo wstawia pytania, losuje premie - BIG BOSS
